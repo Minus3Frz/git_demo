@@ -1,3 +1,3 @@
 ﻿# Circle to Square
 
-Turn a circle into a square with `Transform`.
+Turn a circle into a square over 2 seconds with `Transform`.
